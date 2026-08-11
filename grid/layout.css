@@ -1,0 +1,19 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    /* grid-template-rows: repeat(auto-fit, minmax(200px, 1fr)); */
+
+    gap: 10px;
+    grid-template-areas:
+    "box2 box2 box2"
+    "box1 box4 box4"
+    "box1 box5 box6"
+    "box1 box5 box6";
+}
+
+.container .box {
+    align-items: center;
+    background-color: aqua;
+    min-height: 150px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  }
+
+body {
+min-height: 100vh;
+background-image: url("D:/Full_Stack/data/background.jpg");
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+padding: 30px;
+}
+
+.container {
+width: 70%;
+max-width: 600px;
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 30px;
+
+}
+
+.box {
+width: 500px;
+max-width: 100%;
+background-color: aqua;
+border: 10px solid rgb(16, 216, 231);
+border-radius: 50px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+overflow: hidden;
+
+}
+
+.box img {
+display: block;
+width: 100%;
+height: auto;
+}
