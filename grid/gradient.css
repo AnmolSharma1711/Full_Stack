@@ -1,0 +1,41 @@
+.container .box {
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    background-image: radial-gradient(blue,yellow,green,red);
+    align-items: center;
+    border: solid;
+    border-radius: 200px;
+    justify-content: center;
+    display: flex;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container .nest{
+    height: 200px;
+    width: 200px;
+    border: solid;
+    border-radius: 150px;
+    background: linear-gradient(45deg, blue,red);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    float:left;
+}
+
+.text .hello{
+  font-size: 200px;
+  background-image: linear-gradient(red,blue);
+  background-clip: text;
+  color: transparent;
+}
+
+.text {
+
+
+}

@@ -1,0 +1,38 @@
+#box1 {
+    float:left;
+    background-color: aqua;
+    width:20%;
+    height: 200px;
+}
+#box2 {
+    float:left;
+    background-color: bisque;
+    width:20%;
+    height: 200px;
+    margin-left: 20px;
+}
+#box3 {
+    float:left;
+    background-color: blue;
+    width:20%;
+}
+#box4 {
+    float:left;
+    background-color: blueviolet;
+    width: 20%;
+}
+#box5 {
+    float:left;
+    background-color: chocolate;
+    width:20;
+}
+#box6 {
+    float:left;
+    background-color: cadetblue;
+    width:20%;
+}
+p{
+    font-family:'Courier New', Courier, monospace;
+    font-width: 100px;
+
+}

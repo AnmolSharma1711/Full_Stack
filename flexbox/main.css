@@ -5,21 +5,28 @@
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background-color: #f3f4f6;
+  background: linear-gradient(blue, white, red);
 }
 .login-card {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 20px;
   width: 100%;
   max-width: 400px;
   padding: 40px;
-  background-color: #ffffff;
-  border-radius: 8px
+  border-radius: 8px;
+  border: solid;
+  border-color: aliceblue;
+  background-color: chocolate;
+  box-shadow: 20px, 20px, 20px, black;
 }
+
 .input-group {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  align-self: center;
+  max-width: 200px;
+
 }
 

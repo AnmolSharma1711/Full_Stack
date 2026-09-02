@@ -13,6 +13,14 @@ background-attachment: fixed;
 padding: 30px;
 }
 
+.text{
+  font-size: 50px;
+  font-family:'Times New Roman', Times, serif;
+  margin-bottom: 2px;
+  color: white;
+  text-shadow: 20px, 20px, 20px red;
+}
+
 .container {
 width: 70%;
 max-width: 600px;
@@ -26,13 +34,20 @@ gap: 30px;
 
 .box {
 width: 500px;
-max-width: 100%;
+max-width: 70%;
 background-color: aqua;
-border: 10px solid rgb(16, 216, 231);
-border-radius: 50px;
+/*border: 10px solid rgb(16, 216, 231);
+border-radius: 50px;*/
 box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 overflow: hidden;
-
+top: 50px;
+position: sticky;
+margin-top: 30px;
+outline:8px ridge;
+border-radius: 2rem;;
+outline-color: crimson;
+border-radius: 10px;
+float: left;
 }
 
 .box img {
@@ -40,3 +55,5 @@ display: block;
 width: 100%;
 height: auto;
 }
+
+

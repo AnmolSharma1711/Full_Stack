@@ -1,21 +1,54 @@
        .container {
+        display: flex;
+        flex-direction: row;
+        padding:20px;
+        width: 100%;
+        flex:1;
+       }
+
+       .container_nav {
             display: flex;
             background-color: #c0ea19;
             border-radius: 10px;
             box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            flex:1;
-            flex-direction: row;
+            flex-direction: column;
+            padding: 20px;
+            border: solid;
+            border-radius: 5px;
+            width: 200px;
+            height: 800px;
         }
 
-        .container .option {
+        .container_nav .options {
             color: rgb(30, 239, 11);
-            padding-right: auto;
             color:black;
-            flex:1
+            border:solid;
+            border-radius: 8px;
+            align-self: center;
+            column-gap: 20px;
+            padding: 20px;
+            margin: 20px;
         }
 
-        .container .logo {
+        button {
+            padding: 10px;
+            margin: 20px;
+        }
+
+        .container_nav .logo {
             padding-left: auto;
-            flex: 1
-
         }
+        .container_ops {
+            display: flex;
+            padding: 40px;
+            flex-direction: row;
+            gap: 20px;
+        }
+
+        .table {
+            border:solid;
+            border-radius: 10px;
+            width:200px;
+            height:300px;
+        }
+
