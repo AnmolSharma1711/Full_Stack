@@ -36,17 +36,17 @@ gap: 30px;
 width: 500px;
 max-width: 70%;
 background-color: aqua;
-/*border: 10px solid rgb(16, 216, 231);
-border-radius: 50px;*/
+border: 10px solid rgb(231, 16, 30);
+border-radius: 50px;
 box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 overflow: hidden;
 top: 50px;
 position: sticky;
 margin-top: 30px;
-outline:8px ridge;
-border-radius: 2rem;;
-outline-color: crimson;
-border-radius: 10px;
+/*outline:8px ridge;*/
+border-radius: 2rem;
+/*outline-color: crimson;*/
+border-radius: 30px;
 float: left;
 }
 

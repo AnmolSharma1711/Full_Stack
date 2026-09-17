@@ -1,28 +1,50 @@
-.container {
+/*.container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    /* grid-template-rows: repeat(auto-fit, minmax(200px, 1fr)); */
-
-    gap: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(150px,1fr));
+    grid-template-rows: repeat(auto-fill, minmax(150px,1fr));s
+    gap: 5px;
     grid-template-areas:
     "box1 box1 box2"
-    "box3 box4 box4"
-    "box5 box6 box7"
-    "box8 box8 box9";
+    "box3 box4 box5"
+    "box3 box6 box7"
+    "box8 box9 box9";
+    padding: 20px;
+    margin: 20px;
+}*/
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-gap: 1rem;
+    gap: 1rem;
+    padding: 20px;
 }
 
-@media(max-width:500px){
+.block {
+    align-content: center;
+    background-color: rgb(255, 240, 171);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0);
+    border: solid;
+    border-radius: 10px;
+}
+
+/*@media(max-width:500px){
     .container{
         grid-template-areas:
         "box1 box2 box3"
         "box4 box5 box6"
         "box7 box8 box9";
     }
-}
+}*/
+
+
 
 .container .box {
-    align-items: center;
-    background-color: aqua;
-    min-height: 150px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: solid;
+    border-radius: 10px;
+    background-image: linear-gradient(20deg, rgb(255, 240, 171), rgb(108, 145, 255), rgb(6, 230, 255));
+    min-height: 150px;
+    display:grid;
+    place-content: center;
 }
