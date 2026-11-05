@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreamGrid Layout</title>
+  <style>
+    /* ==========================================
+       1. GLOBAL RESET & DARK THEME
+       ========================================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #141414;
+      color: #ffffff;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ==========================================
+       2. HERO BANNER (Positioning Overlay Content)
+       ========================================== */
+    .hero-banner {
+      position: relative;
+      width: 100%;
+      height: 70vh; /* Banner takes up 70% of viewport height */
+      background: linear-gradient(to top, #141414, transparent), 
+                  url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1200') no-repeat center center/cover;
+      display: flex;
+      align-items: flex-end; /* Push text content to the bottom of the hero banner */
+      padding: 0 4% 40px 4%;
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      line-height: 1.4;
+      margin-bottom: 20px;
+      color: #e5e5e5;
+    }
+
+    .hero-btns button {
+      padding: 10px 24px;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    .play-btn {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .info-btn {
+      background-color: rgba(109, 109, 110, 0.7);
+      color: #ffffff;
+    }
+
+    /* ==========================================
+       3. STREAMGRID ROW & SLIDER (Flexbox Carousel)
+       ========================================== */
+    .row-container {
+      padding: 20px 4%;
+    }
+
+    .row-title {
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #e5e5e5;
+    }
+
+    /* The horizontal scroll wrapper */
+    .slider-wrapper {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto; /* Enables horizontal scroll */
+      scroll-behavior: smooth;
+      padding-bottom: 15px; /* Spacing below cards */
+    }
+
+    /* Hide default ugly scrollbars */
+    .slider-wrapper::-webkit-scrollbar {
+      display: none;
+    }
+    .slider-wrapper {
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+    }
+
+    /* Individual Movie Card */
+    .movie-card {
+      position: relative;
+      flex: 0 0 240px; /* Crucial: stop cards from growing or shrinking */
+      aspect-ratio: 16 / 9; /* Landscape sizing */
+      border-radius: 4px;
+      overflow: hidden;
+      cursor: pointer;
+      background-color: #2c2c2c;
+      transition: transform 0.2s ease;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05); /* Clean hover elevation */
+    }
+
+    .movie-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ==========================================
+       4. RESPONSIVE DESIGN (Media Queries)
+       ========================================== */
+    @media (max-width: 768px) {
+      .hero-banner {
+        height: 50vh;
+      }
+      .hero-title {
+        font-size: 2.2rem;
+      }
+      .hero-desc {
+        font-size: 0.9rem;
+      }
+      .movie-card {
+        flex: 0 0 160px; /* Scale down card width on smaller screens */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Hero Banner Area -->
+  <header class="hero-banner">
+    <div class="hero-content">
+      <h1 class="hero-title">The Witcher</h1>
+      <p class="hero-desc">Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world where people often prove more wicked than beasts.</p>
+      <div class="hero-btns">
+        <button class="play-btn">▶ Play</button>
+        <button class="info-btn">ⓘ More Info</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Slider Category Row -->
+  <main class="row-container">
+    <h2 class="row-title">Trending Now</h2>
+    <div class="slider-wrapper">
+      
+      <!-- Card 1 -->
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500" alt="Show 1">
+      </div>
+
+      <!-- Card 2 -->
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500" alt="Show 2">
+      </div>
+
+      <!-- Card 3 -->
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=500" alt="Show 3">
+      </div>
+
+      <!-- Card 4 -->
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500" alt="Show 4">
+      </div>
+
+      <!-- Card 5 -->
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=500" alt="Show 5">
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>

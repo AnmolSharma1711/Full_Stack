@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TilePress Masonry Gallery</title>
+  <style>
+    /* ==========================================
+       1. GLOBAL RESET & LAYOUT
+       ========================================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f7f7f7;
+      font-family: Arial, sans-serif;
+      padding: 24px;
+    }
+
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .gallery-header h1 {
+      font-size: 2rem;
+      color: #333333;
+    }
+
+    /* ==========================================
+       2. MASONRY ENGINE (The Clean CSS Way)
+       ========================================== */
+    .masonry-container {
+      /* Establishes column layout */
+      column-count: 4; /* Standard 4-column desktop layout */
+      column-gap: 16px; /* Spacing between columns */
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ==========================================
+       3. PIN CARD (Individual Item Layout)
+       ========================================== */
+    .pin-card {
+      /* Crucial: Prevents a card from splitting across two columns */
+      break-inside: avoid; 
+      
+      background-color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 16px; /* Spacing below cards in the column */
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease-in-out;
+      cursor: pointer;
+    }
+
+    .pin-card:hover {
+      transform: scale(1.02); /* Slight scale-up */
+    }
+
+    .pin-image {
+      width: 100%;
+      display: block; /* Removes baseline white spaces */
+    }
+
+    .pin-content {
+      padding: 12px 16px;
+    }
+
+    .pin-title {
+      font-size: 0.95rem;
+      font-weight: bold;
+      color: #222222;
+      margin-bottom: 6px;
+    }
+
+    .pin-author {
+      font-size: 0.8rem;
+      color: #767676;
+    }
+
+    /* ==========================================
+       4. MOBILE & TABLET MEDIA QUERIES
+       ========================================== */
+    @media (max-width: 992px) {
+      .masonry-container {
+        column-count: 3; /* 3 Columns on Tablets */
+      }
+    }
+
+    @media (max-width: 768px) {
+      .masonry-container {
+        column-count: 2; /* 2 Columns on Mobiles */
+      }
+    }
+
+    @media (max-width: 480px) {
+      .masonry-container {
+        column-count: 1; /* 1 Column on ultra-narrow displays */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="gallery-header">
+    <h1>TilePress Gallery</h1>
+  </header>
+
+  <!-- Masonry Grid Wrapper -->
+  <main class="masonry-container">
+
+    <!-- Card 1 (Short Portrait) -->
+    <div class="pin-card">
+      <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=400&h=300&fit=crop" alt="Abstract Art" class="pin-image">
+      <div class="pin-content">
+        <h2 class="pin-title">Digital Abstract Art</h2>
+        <p class="pin-author">By Creator One</p>
+      </div>
+    </div>
+
+    <!-- Card 2 (Long Portrait) -->
+    <div class="pin-card">
+      <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&h=600&fit=crop" alt="Fluid Design" class="pin-image">
+      <div class="pin-content">
+        <h2 class="pin-title">Vibrant Fluid Flowing</h2>
+        <p class="pin-author">By Artist Two</p>
+      </div>
+    </div>
+
+    <!-- Card 3 (Medium Portrait) -->
+    <div class="pin-card">
+      <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=400&h=450&fit=crop" alt="Nature" class="pin-image">
+      <div class="pin-content">
+        <h2 class="pin-title">Geometric Mountain Peaks</h2>
+        <p class="pin-author">By Explorer Three</p>
+      </div>
+    </div>
+
+    <!-- Card 4 (Long Portrait) -->
+    <div class="pin-card">
+      <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=550&fit=crop" alt="Photography" class="pin-image">
+      <div class="pin-content">
+        <h2 class="pin-title">Sunset Ocean Waves</h2>
+        <p class="pin-author">By Wave Hunter</p>
+      </div>
+    </div>
+
+    <!-- Card 5 (Short Portrait) -->
+    <div class="pin-card">
+      <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400&h=250&fit=crop" alt="Minimalist" class="pin-image">
+      <div class="pin-content">
+        <h2 class="pin-title">Retro Architecture</h2>
+        <p class="pin-author">By Urban Design</p>
+      </div>
+    </div>
+
+    <!-- Card 6 (Medium Portrait) -->
+    <div class="pin-card">
+      <img src="https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?w=400&h=400&fit=crop" alt="Neon" class="pin-image">
+      <div class="pin-content">
+        <h2 class="pin-title">Cyberpunk Synthwave</h2>
+        <p class="pin-author">By RetroFuture</p>
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>
