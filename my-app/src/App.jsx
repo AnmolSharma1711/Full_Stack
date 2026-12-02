@@ -13,6 +13,10 @@ function App() {
   return (
     <>
     <section id='center'>
+      <img src={src/assets/image.png} className="img" alt="Hello Kitty" />
+    </section>
+
+    <section id='center'>
       <Button count={count} handleButtonClick={handleButtonClick}/>
       <Button count={count} handleButtonClick={handleButtonClick}/>
       </section>
@@ -20,5 +24,4 @@ function App() {
     </>
   )
 }
-
 export default App
